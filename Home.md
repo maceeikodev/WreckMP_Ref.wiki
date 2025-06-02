@@ -1,7 +1,7 @@
 Welcome to WreckMP API documentation! Examples, explanations and tutorials can be found [here](https://github.com/maceeikodev/WreckMP-Docs/wiki). This wiki only serves as code documentation.
 
 # Table of contents
-All classes listed below are in **WreckMP_Ref.dll** and in the namespace **WreckMP_Ref**:
+All classes listed below are in **WreckMP_Ref.dll** and in the namespace **WreckAPI**:
 - [GameEvent]()
 - [GameEventReader]()
 - [GameEventWriter]()
