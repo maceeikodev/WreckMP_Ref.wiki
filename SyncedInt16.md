@@ -9,7 +9,7 @@ Creates a Int16 (short) variable, whose value is automatically synced across cli
 
 # Constructor
 ```cs
-public SyncedShort(string uid, bool registerTimer = false);
+public SyncedInt16(string uid, bool registerTimer = false);
 ```
 Create an instance.
 
