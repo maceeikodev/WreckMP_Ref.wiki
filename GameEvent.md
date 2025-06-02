@@ -1,17 +1,17 @@
-# GameEvent
+# Definition
 ```cs
 public class GameEvent
 ```
 Core class for sending data between players. Can be created in singleplayer session too for ease of programming, but sending won't do anything and the callback will never be called.
 
-## Properties
+# Properties
 `public int Hash { get; }` - The unique hash of the game event computed from the name.
 
 `public string Name { get; }` - The unique name of the game event assigned in constructor.
 
 `public GameScene TargetScene { get; }` - The target game scene of the game event assigned in constructor.
 
-## Constructors
+# Constructors
 ```cs
 public GameEvent(string name, Action<WreckAPI.GameEventReader> callback, WreckAPI.GameScene targetScene = WreckAPI.GameScene.Game);
 ```
@@ -23,7 +23,7 @@ Creates an instance of GameEvent.
 
 `targetScene` - Target scene to receive the event in. If it's received when different scene is loaded, the callback won't be called.
 
-## Methods
+# Methods
 ```cs
 public WreckAPI.GameEventWriter Writer();
 ```
